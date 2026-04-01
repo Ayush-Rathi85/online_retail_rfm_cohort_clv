@@ -1,0 +1,28 @@
+{
+  "retail_gini": 0.741,
+  "retail_top10_rev_share_pct": 63.9,
+  "retail_clv_6m_spearman": 0.623,
+  "telco_rows": 7043,
+  "telco_blank_totalcharges_imputed": 11,
+  "telco_churn_rate_pct": 26.54,
+  "logrank_m2m_vs_2yr_chi2": 1550.5,
+  "logreg_cv": {
+    "roc_auc": 0.8449,
+    "pr_auc": 0.6538,
+    "brier": 0.1356
+  },
+  "histgb_cv": {
+    "roc_auc": 0.8441,
+    "pr_auc": 0.6558,
+    "brier": 0.1357
+  },
+  "best_model": "Logistic Regression",
+  "optimal_contact_pct": 44.0,
+  "optimal_prob_threshold": 0.241,
+  "max_expected_profit_usd": 136844.0,
+  "top_3_drivers": [
+    "Contract",
+    "tenure",
+    "MonthlyCharges"
+  ]
+}

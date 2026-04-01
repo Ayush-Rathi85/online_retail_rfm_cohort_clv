@@ -1,0 +1,7 @@
+step,rows_removed,rows_remaining,revenue_removed_gbp,revenue_remaining_gbp
+0. Raw Combined (2009-2011),0,1067371,0.0,19287250.57
+1. Exact duplicates,34337,1033034,432268.72,18854981.85
+2. Cancellations ('C'),19104,1013930,-1462050.61,20317032.46
+3. Missing Customer ID,234437,779493,2942780.04,17374252.42
+4. Quantity <= 0 or Price <= 0,70,779423,0.0,17374252.42
+5. Non-product admin codes,2598,776825,293675.55,17080576.87

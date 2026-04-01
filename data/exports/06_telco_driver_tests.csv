@@ -1,0 +1,5 @@
+feature,test,stat,p_value,effect_size,effect_metric
+Contract,Chi-Square,1184.6,0.0,0.41,cramers_v
+InternetService,Chi-Square,732.31,0.0,0.322,cramers_v
+PaymentMethod,Chi-Square,648.14,0.0,0.303,cramers_v
+MonthlyCharges,Mann-Whitney U,6003125.5,0.0,15.22,median_diff_usd
